@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.heltytape_eng.twa",
+        "sha256_cert_fingerprints": ["BC:93:33:83:75:50:1D:2C:1D:B9:A6:4F:67:D7:67:01:53:7F:46:8C:56:C3:D4:02:C6:AD:5C:D4:7A:72:94:13"]
+      }
+    }]
